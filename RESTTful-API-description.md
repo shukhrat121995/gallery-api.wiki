@@ -127,16 +127,16 @@ Describe at least two clients or services that could use your Web API. You must 
 **Get post**
 As with any gallery type service, you can get the particular unit of content via the usual endpoint and GET request.
 
-**Upload post**
+**Upload post**<br/>
 This provides creators with the functionality to upload their art to the site. The API is accessed using a client-side web interface, and users could upload their work through their own devices with the use of this interface.
 
-**Filter posts**
+**Filter posts**<br/>
 Apart from viewing all available art on their feed, users can also choose to filter art by various categories, which include the type of art, characters, licensing, etc.
 
-**Download posts**
+**Download posts**<br/>
 All content could be downloaded for all users without authorization.
 
-**View post**
+**View post**<br/>
 The function that works mainly for statistical purposes, each click will invoke GET request by incrementing views for a particular post.
 
 
