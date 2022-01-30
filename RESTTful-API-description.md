@@ -233,6 +233,6 @@ BODY
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Creating a repository|Shukhrat Mirrakhimov|0.5h| 
-|Working on overview|Shukhrat Mirrakhimov|7h| 
+|Working on overview and general concept|Shukhrat Mirrakhimov|7h| 
 |Description of API concept|Savidu Dias|8h| 
-|Related work |Mariia Shushakova|8h| 
+|Related work research|Mariia Shushakova|8h| 
