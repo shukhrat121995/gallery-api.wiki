@@ -168,6 +168,7 @@ PUT: It amends existing data.
 DELETE: This function erases existing data
 ### Some experiments with API  Instagram
 **Authorization:** 
+```ruby
 /** send POST request on https://www.instagram.com/accounts/login/ajax/ **/
 POST
      https://www.instagram.com/accounts/login/ajax/ 
@@ -185,8 +186,9 @@ BODY
  /** If the login or password is incorrect json response**/
 {"authenticated": false, "user": true, "status": "ok"}
  /** In any other cases, if the response is not in json format and there are redirects (you are doing something wrong) **/
-
+```
 **Upload photo:**
+```ruby
 /** To upload an image, send a POST request **/
 /** $microtime get the time in microtime this will be our id photo **/
 $microtime = round(microtime(true) * 1000);
@@ -222,7 +224,7 @@ BODY
       upload_id=$microtime&caption={text, hashtags}&usertags=&custom_accessibility_caption=&retry_timeout=
 /** A successful response from the server in json should contain */
 {"status":"ok", "media":{"id":"***", ...}}
-
+```
 
 ---
 
