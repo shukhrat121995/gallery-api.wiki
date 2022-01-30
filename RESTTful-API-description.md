@@ -199,7 +199,7 @@ HEADER
       x-entity-name: 'fb_uploader_' . $microtime /** id photo **/
       offset: 0
       user-agent: Mozilla/5.0 (iPhone; CPU iPhone OS 11_4_1 like Mac OS X; ru-RU) AppleWebKit/537.36 (KHTML, like Gecko)  Version/11.4.1 Mobile/15G77 Safari/537.36 Puffin/5.2.2IP
-      x-entity-length: filesize($file_temp) /** Size фото **/
+      x-entity-length: filesize($file_temp) /** Size photo**/
       x-instagram-rupload-params: {"media_type":1,"upload_id":"' . $microtime . '","upload_media_height":' . $height . ',"upload_media_width":' . $width . '}
      x-csrftoken: /** previously received cookie csrftoken **/
      x-ig-app-id: 1217981644879628
