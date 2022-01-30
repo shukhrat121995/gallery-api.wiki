@@ -28,6 +28,8 @@ A user has a profile, basic information, activity information (stores, for insta
 * Downloading of content
 
 
+![general_flowchart_CRUD_request](https://github.com/shukhrat121995/gallery-api/blob/main/2022-01-30_15h19_16.png)
+
 ---
 
 ## API uses
