@@ -60,13 +60,13 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *The gallery-api Web API offers different functionalities, mainly to present and filter various media content (images, video, etc) among the people about topics they are interested in. This resource can be compared to a light version of ‘Instagram’, where users can create their own board with the content they are concerned about. Content is grouped in the one main ‘wall’ (thread) that can be filtered by diverse tags and more narrow topics.
+:pencil2: The gallery-api Web API offers different functionalities, mainly to present and filter various media content (images, video, etc) among the people about topics they are interested in. This resource can be compared to a light version of ‘Instagram’, where users can create their own board with the content they are concerned about. Content is grouped in the one main ‘wall’ (thread) that can be filtered by diverse tags and more narrow topics.
 
 The gallery is accessible to everyone, there is no authorization for viewing it. However, control of the content - post, delete, update can only be done by providing the credentials of a registered user.
 
 This API could exist as part of an online social media environment system where it is responsible for offering entertaining purposes features, (for example, sharing photos from the last trip) that can be included in other components of the social network environment. 
 Or as a continuation of the visual addition to any business website (for instance, a portfolio) in order to not overload the functionality with extra heavy content for the main site.
-Besides, any content unit will keep track of the views numbers, so it can be used for statistical purposes in some kind of social research.*
+Besides, any content unit will keep track of the views numbers, so it can be used for statistical purposes in some kind of social research.
 
 ---
 
@@ -95,7 +95,7 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *The API permits users to post photos/videos (any other visual content). The gallery contains a list of filters, which allow users to narrow down the visual content. 
+:pencil2: The API permits users to post photos/videos (any other visual content). The gallery contains a list of filters, which allow users to narrow down the visual content. 
 Users could view and download the particular visual content, and open it separately. Besides, authorized users could add/delete or update the content of their own gallery.
 Moreover, each content unit contains the number of views, which is incremented by clicking on a particular content unit, which can later be used for statistical analysis.
 
@@ -104,7 +104,7 @@ A user has a profile, basic information, activity information (stores, for insta
 * Add content 
 * Edit content (name)
 * Delete content
-* Downloading of content*
+* Downloading of content
 
 
 ---
@@ -123,7 +123,7 @@ Describe at least two clients or services that could use your Web API. You must 
 
 ---
 
-:pencil2: *
+:pencil2: 
 **Get post**
 As with any gallery type service, you can get the particular unit of content via the usual endpoint and GET request.
 
@@ -138,7 +138,6 @@ All content could be downloaded for all users without authorization.
 
 **View post**
 The function that works mainly for statistical purposes, each click will invoke GET request by incrementing views for a particular post.
-*
 
 
 
