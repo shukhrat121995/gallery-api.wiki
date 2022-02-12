@@ -77,14 +77,46 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil2: *The table can have the following structure*
-
+## Table User
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|id|integer|NOT NULL|primary key numerical identifier|unique|PK| 
+|username|varchar(20)|NOT NULL|unique name of user|unique|| 
+|firstname|varchar(20)|NULL|first name|-|| 
+|lastname|varchar(20)|NULL|last name|-|| 
+|email|varchar(20)|NOT NULL|email|-|| 
+|password|varchar(20)|NOT NULL|password|-|| 
+|lastLogin|date|NULL|timestamp of last login|-|| 
+
+## Table Category
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|integer|NOT NULL|primary key numerical identifie|unique|PK| 
+|title|varchar(25)|NOT NULL|title of category filter|unique???|| 
+|description|varchar(255)|NULL|description of category filter|-|| 
+
+## Table Wallpaper
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|integer|NOT NULL|primary key numerical identifie|unique|PK| 
+|user|integer|NOT NULL|FK to the table User|unique|FK - user(table User)| 
+|categor|integer|NOT NULL|FK to the table Categoty|unique|FK - category(table Category)|
+|image|string|NULL|link to the image|-|| 
+|imageThumbnail|binary|NULL|previw of picture|-|| 
+|tags|string|NULL|name of tag?|-|| 
+|visability|boolean|NULL|true/false visible picture or not?|-|| 
+|upload_time|date|NULL|timestamp of uploading picture|-|| 
+|likes|integer|NULL|numeric value for likes|-|| 
+|views|integer|NULL|numeric values for views|-|| 
+
+## Table Contact
+**<description!>**
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|integer|NOT NULL|primary key numerical identifier|unique|PK| 
+|fullname|varchar(255)|NULL|name of contact|unique?|| 
+|message|text|NULL|message from contact|-|| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
@@ -128,8 +160,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Create a database from side applicarion|Shukhrat Mirrakhimov|20h| 
+|ORM + schema of DB|Savidu Dias|16h| 
+|Documentation|Mariia Shushakova|8h| 
+ 
