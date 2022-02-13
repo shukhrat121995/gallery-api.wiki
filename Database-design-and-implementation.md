@@ -138,7 +138,7 @@ ALTER TABLE "Wallpaper" ADD CONSTRAINT "Wallpaper_fk1" FOREIGN KEY ("category") 
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Create a database from side applicarion|Shukhrat Mirrakhimov|20h| 
+|Create a database from side application|Shukhrat Mirrakhimov|20h| 
 |ORM + schema of DB|Savidu Dias|16h| 
 |Documentation|Mariia Shushakova|8h| 
  
