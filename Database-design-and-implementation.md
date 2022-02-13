@@ -75,7 +75,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |fullname|varchar(255)|NULL|name of contact|unique?|| 
 |message|text|NULL|message from contact|-|| 
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+![DB_diagram](https://github.com/shukhrat121995/gallery-api/blob/main/2022-02-13_18h47_03.png)
 
 ---
 
