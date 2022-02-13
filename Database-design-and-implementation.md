@@ -60,12 +60,12 @@ _This table keeps data regarding feedback from other users, so there are no rela
 <bloquote>
 <strong>The code repository must contain: </strong>
 <ol>
-<li>The ORM models and functions</li>
-<li>A <var>.sql dump</var> of a database or the <var>.db file</var> (if you are using SQlite). You must provide a populated database in order to test your models.</li>
-<li>The scripts used to generate your database (if any)</li>
-<li>If you are using python, the requirements.txt file.</li> 
+<li>:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp;The ORM models and functions</li>
+<li>:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp;A <var>.sql dump</var> of a database or the <var>.db file</var> (if you are using SQlite). You must provide a populated database in order to test your models.</li>
+<li>:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp;The scripts used to generate your database (if any)</li>
+<li>:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp;If you are using python, the requirements.txt file.</li> 
 
-<li>A README.md file containing:
+<li>:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp;A README.md file containing:
 	<ul>
 		<li>All dependencies (external libraries) and how to install them</li>
 		<li>Define database (MySQL, SQLite, MariaDB, MongoDB...) and version utilized</li>
@@ -73,7 +73,7 @@ _This table keeps data regarding feedback from other users, so there are no rela
 		<li>Instructions on how to setup and populate the database.</li>
 	</ul>
 </li>
-<li> If you are using python a `requirements.txt` with the dependencies</li>
+<li>:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp;If you are using python a `requirements.txt` with the dependencies</li>
 </ol>
 
 </bloquote>
