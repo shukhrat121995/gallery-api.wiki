@@ -35,45 +35,47 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ---
 
 ## Table User
+_Table 'User' contains data regarding users, their personal data (name, surname) for profile, and their credentials._
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|NOT NULL|primary key numerical identifier|unique|PK| 
+|id|serial|NOT NULL|primary key numerical identifier|unique/serial|PK| 
 |username|varchar(20)|NOT NULL|unique name of user|unique|| 
 |firstname|varchar(20)|NULL|first name|-|| 
-|lastname|varchar(20)|NULL|last name|-|| 
-|email|varchar(20)|NOT NULL|email|-|| 
-|password|varchar(20)|NOT NULL|password|-|| 
+|lastname|varchar(50)|NULL|last name|-|| 
+|email|varchar(50)|NOT NULL|email|-|| 
+|password|varchar(50)|NOT NULL|password|-|| 
 |lastLogin|date|NULL|timestamp of last login|-|| 
 
 ## Table Category
+_Table 'Category' includes data about categories, which user could use during content filtering/sorting. Categories based on title and description of particular categoty._
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|NOT NULL|primary key numerical identifie|unique|PK| 
-|title|varchar(25)|NOT NULL|title of category filter|unique???|| 
-|description|varchar(255)|NULL|description of category filter|-|| 
+|id|serial|NOT NULL|primary key numerical identifier|unique/serial|PK|
+|title|varchar(25)|NOT NULL|title of category filter|unique|| 
+|description|varchar(255)|NOT NULL|description of category filter?|-|| 
 
 ## Table Wallpaper
+_One of the main tables, which responsible for the content of the application. It contains data regarding images, likes, views, some tags for searching content, etc._
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|NOT NULL|primary key numerical identifie|unique|PK| 
+|id|serial|NOT NULL|primary key numerical identifier|unique/serial|PK|
 |user|integer|NOT NULL|FK to the table User|unique|FK - user(table User)| 
-|categor|integer|NOT NULL|FK to the table Categoty|unique|FK - category(table Category)|
-|image|string|NULL|link to the image|-|| 
-|imageThumbnail|binary|NULL|previw of picture|-|| 
-|tags|string|NULL|name of tag?|-|| 
-|visability|boolean|NULL|true/false visible picture or not?|-|| 
-|upload_time|date|NULL|timestamp of uploading picture|-|| 
-|likes|integer|NULL|numeric value for likes|-|| 
-|views|integer|NULL|numeric values for views|-|| 
+|category|integer|NOT NULL|FK to the table Categoty|unique|FK - category(table Category)|
+|image|varchar(255)|NOT NULL|link to the image|-|| 
+|imageThumbnail|binary|NOT NULL|previw of picture|-|| 
+|tags|varchar(255)|NOT NULL|name of tag for searching content|-|| 
+|visability|boolean|NOT NULL|true/false visible picture or not|-|| 
+|upload_time|date|NOT NULL|timestamp of uploading picture|-|| 
+|likes|integer|NOT NULL|numeric value for likes|DEFAULT '0'|| 
+|views|integer|NOT NULL|numeric values for views|DEFAULT '0'|| 
 
 ## Table Contact
-**<description!>**
+_This table keeps data regarding feedback from other users, so there are no relations to other tables._
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|NOT NULL|primary key numerical identifier|unique|PK| 
-|fullname|varchar(255)|NULL|name of contact|unique?|| 
-|message|text|NULL|message from contact|-|| 
+|id|serial|NOT NULL|primary key numerical identifier|unique/serial|PK|
+|fullname|varchar(255)|NOT NULL|name of user, who leave feedback|-|| 
+|message|text|NOT NULL|feedback|-|| 
 
 ![DB_diagram](https://github.com/shukhrat121995/gallery-api/blob/main/2022-02-13_18h47_03.png)
 
@@ -109,9 +111,58 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 </details>
 
 ---
+## The scripts used to generate our database
+```ruby
+CREATE TABLE "public.User" (
+	"id" serial NOT NULL,
+	"username" varchar(20) NOT NULL UNIQUE,
+	"firstName" varchar(50),
+	"lastName" varchar(50),
+	"email" varchar(50) NOT NULL,
+	"password" varchar(50) NOT NULL,
+	"lastLogin" DATE NOT NULL,
+	CONSTRAINT "User_pk" PRIMARY KEY ("id")
+) WITH (
+  OIDS=FALSE
+);
 
-:pencil2: *You do not need to write anything in this section, just complete the implementation.*
+CREATE TABLE "public.Category" (
+	"id" serial NOT NULL,
+	"title" varchar(25) NOT NULL UNIQUE,
+	"description" varchar(255) NOT NULL,
+	CONSTRAINT "Category_pk" PRIMARY KEY ("id")
+) WITH (
+  OIDS=FALSE
+);
 
+CREATE TABLE "public.Wallpaper" (
+	"id" serial NOT NULL,
+	"user" integer NOT NULL,
+	"category" integer NOT NULL,
+	"image" VARCHAR(255) NOT NULL UNIQUE,
+	"imageThumbnail" BINARY NOT NULL,
+	"tags" VARCHAR(255) NOT NULL,
+	"visibility" BOOLEAN NOT NULL,
+	"upload_time" DATE NOT NULL,
+	"likes" integer NOT NULL DEFAULT '0',
+	"views" integer NOT NULL DEFAULT '0',
+	CONSTRAINT "Wallpaper_pk" PRIMARY KEY ("id")
+) WITH (
+  OIDS=FALSE
+);
+
+CREATE TABLE "public.Contact" (
+	"id" serial NOT NULL,
+	"fullName" varchar(255) NOT NULL,
+	"message" TEXT NOT NULL,
+	CONSTRAINT "Contact_pk" PRIMARY KEY ("id")
+) WITH (
+  OIDS=FALSE
+);
+
+ALTER TABLE "Wallpaper" ADD CONSTRAINT "Wallpaper_fk0" FOREIGN KEY ("user") REFERENCES "User"("id");
+ALTER TABLE "Wallpaper" ADD CONSTRAINT "Wallpaper_fk1" FOREIGN KEY ("category") REFERENCES "Category"("id");
+```
 ---
 
 ## Resources allocation 
