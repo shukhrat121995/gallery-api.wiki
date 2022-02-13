@@ -1,48 +1,5 @@
 # Important information for Deadline 2
 
-
-:bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 2** *(see course information at [Lovelace](http://lovelace.oulu.fi))*
-
----
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Chapter summary</strong>
-</summary>
-
-<bloquote>
-In this section students must design and implement the database structure (mainly the data model).
-
-In this section you must implement:
-<ul>
-<li>The database table structure.</li>
-<li>The data models (ORM)</li>
-<li>Data models access methods (if needed)</li>
-<li>Populating the database using the models you have created</li>
-<ul>
-</bloquote>
-<strong>In this section you should aim for a high quality small implementation instead of implementing a lot of features containing bugs and lack of proper documentation.</strong>
-<h3>SECTION GOALS:</h3>
-<ol>
-<li>Understand database basics</li>
-<li>Understand how to use ORM to create database schema and populate a database</li>
-<li>Setup and configure database</li>
-<li>Implement database backend</li>
-</ol>
-</details>
-
----
-
-<details>
-<summary>
-:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Chapter evaluation (max 5 points)</strong>
-</summary>
-
-<bloquote>
-You can get a maximum of 9 points after completing this section. More detailed evaluation is provided in the evaluation sheet in Lovelace.
-</bloquote>
-
-</details>
-
 ---
 
 # Database design and implementation
