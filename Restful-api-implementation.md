@@ -1,5 +1,3 @@
-# Important information for Deadline 3
-
 <h3>CHAPTER GOALS</h3>
 <ul>
 <li>Implement a RESTful API</li>
