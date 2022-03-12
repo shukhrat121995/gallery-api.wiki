@@ -124,26 +124,12 @@ The purpose of this application is to present website visitors with the artwork.
 
 ## Extras
 
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Details on extra features</strong>
-</summary>
-<bloquote>
-This section lists the additional features that will be graded as part of the API but are not required. In addition to implementing the feature you are also asked to write a short description for each.
-</bloquote>
-
-</details>
-
 ### URL Converters
 
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Fill this section if you used URL converters</strong>
-</summary>
 <bloquote>
 Write a short rationale of how URL converters are used, including your thoughts on the possible trade-offs. Go through all URL parameters in your API and describe whether they use a converter, what property is used for converting, or why it's not using a converter.
 </bloquote>
-</details>
+
 
 ---
 
