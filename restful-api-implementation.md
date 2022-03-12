@@ -12,30 +12,23 @@
 ---
 
 # RESTful API implementation
-
 ## List of implemented resources
-
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
-
-<bloquote>
-A list of all implemented resources. Consider that you do not need to implement every resource you initially planned. &nbsp; The minimum requirements are summarized in the Minimum requirements section from the Project work assignment. <em>Do not forget to include in the <a href="doc/README.md">README.md</a> file which is the path to access to your application remotely.</em>
-
-</bloquote>
-
-</details>
-
 ---
 
-:pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
-
-|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
+|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented? |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|Resource Name 1| /api/characters | returns a list of characters| GET | Yes |
+|Resource Name 2| /api/search |returns a list of wallpapers that you specified in the url parameter (more description below table*) | GET |YES|
+|Resource Name 3| /api/likes/<wallpaper_id>/increase |incrementing likes number of a specific wallpaper | PUT|YES|
+|Resource Name 4| /api/likes/<wallpaper_id>/decrease |decrementin likes number of a specific wallpaper | PUT|YES|
+|Resource Name 5| /api/increment-views/<wallpaper_id> |incrementing the views number of a specific wallpaper| PUT|YES|
+|Resource Name 6| /api/contact-us> |post feedback from users, the body must contain full_name, email, and messager| POST|YES|
 
+*Resource Name2: /api/search?format=api&limit=20&offset=0&query=&order=li
+- limit - number of objects in returned JSON, 
+- offset - staring index, 
+- query - can you be used in order to search for some specific wallpaper (e.g. "star wars", "yoda" and etc.), but if it is None it will select all available wallpapers inside your database, 
+- order - you can set the order by likes, views, and date;
 ---
 
 ## Basic implementation
