@@ -107,21 +107,18 @@ Expected status code <404> but was <500>.
 ---
 
 ## REST conformance
+### Addressability
+The main purpose of the Star Wars art gallery is to provide end-users with a service that allows them to view the artwork. Additionally, we want users to be able to find artwork based on their favorite characters. Given the vast collection of artwork, the API should also facilitate functions for searching and filtering the collection. These information are exposed through resources as follows:
 
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
+* `/api/characters/` provides a list of characters that can be later used to filter the artwork.
+* `/api/search/` is a GET method that allows users to search through the collection, providing arguments through query parameters.
 
-<bloquote>
-Explain briefly how your API meets REST principles. Focus specially in these three principles: <strong>Addressability, Uniform interface, and Statelessness</strong>. Provide examples (e.g. how does each HTTP method work in your API). Note that Connectedness will be addressed in Deadline 4.
-</bloquote>
+### Uniform Interface
+The set of resources provides information to the client (web browser) in JSON format. This allows the client (developed using ReactJS) to retrieve this information in JSON format and present it in an elegant and meaningful way to the end-user.
 
-</details>
+### Statelessness
+The purpose of this application is to present website visitors with the artwork. At its core, the application simply delivers media content in the form of images. As a result, none of the implemented rest APIs require mechanisms to keep track of the state of its clients.
 
----
-
-:pencil2: *Write your text here*
 
 ---
 
