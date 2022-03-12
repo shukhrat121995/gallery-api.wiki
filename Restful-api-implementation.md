@@ -67,7 +67,7 @@
         external libraries are listed in README.md file
 	<li>We recommend to include a set of scripts to execute your tests. ✔️</li> 
 instruction to execute tests in README.md file
-	<li>A <a href="documents/README.md">README.md</a> file containing: ✔️
+	<li>A README.md file containing: ✔️
 		<ul>
 			<li>Dependencies (external libraries)</li>
 			<li>Instructions on how to run the different tests for your application.</li>
