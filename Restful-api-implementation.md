@@ -313,7 +313,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|API implementation|Shuhkrat Mirakhimov|20h| 
+|API implementation|Shuhkrat Mirrakhimov|20h| 
 |API implementation|Savidu Dias|12h| 
 |Description of documentation|Savidu Dias|5h| 
 |Description of documentation|Mariia Shushakova|4h| 
