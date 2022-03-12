@@ -125,32 +125,154 @@ The purpose of this application is to present website visitors with the artwork.
 ## Extras
 
 ### URL Converters
-
-<bloquote>
-Write a short rationale of how URL converters are used, including your thoughts on the possible trade-offs. Go through all URL parameters in your API and describe whether they use a converter, what property is used for converting, or why it's not using a converter.
-</bloquote>
-
-
----
-
-:pencil2: *Write your text here*
+I will do it..
 
 ---
 
 ### Schema Validation
+Some Schema validation has been done in the frame of functional testing (look [verifyCharactersSchemaTest()](https://github.com/shukhrat121995/gallery-api/blob/main/tests-gallery-api/src/test/java/com/starwars/api/tests/GetCharactersTests.java) )
 
+Also, some schemas are presented below for api-s: 
+- `/api/category/`
+- `/api/search/`
 <details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Fill this section if you used JSON schema validation</strong>
-</summary>
-<bloquote>
-Write a short description of your JSON schemas, including key decision making for choosing how to validate each field. 
-</bloquote>
+
+### JSON Schema:
+
+```ruby
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Star Wars Arts",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/category/": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "provides the list of categories",
+            "content": {
+              "application/json": {
+                "example": [
+                  {
+                    "id": 33,
+                    "title": "darth vader",
+                    "description": "Not only is Darth Vader the most iconic character in Star Wars, but in all of cinema history. The voice, the suit, the breathing, you instantly know it's Vader whether you are a Star Wars fan or not. A character as iconic as the movies themselves. <br>\\r\\nThe tragic story of his fall to the dark side is an absolute tragedy, but at the same time, we can relate to him for his turn. The reveal that he was Luke’s father is also one of the most iconic and heartbreaking scenes in cinema.",
+                    "rank": 1
+                  },
+                  {
+                    "id": 34,
+                    "title": "obi-wan kenobi",
+                    "description": "By any measure, Obi-Wan Kenobi was the greatest Jedi of his age. No other Jedi accomplished as much, sacrificed more, and above all, stayed true to his Order, Democracy, and the Republic. He even killed his own \\\"brother\\\" when it became the right thing to do. In the end, he even gave his own life to make sure Luke could get away, thus saving the galaxy again, with his last breath. No other Jedi delivered as many results as Obi-Wan.",
+                    "rank": 2
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/search/": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "provides results after image search",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Image"
+                },
+                "example": [
+                  {
+                    "id": 818,
+                    "collection": "luke skywalker",
+                    "description": "Luke and Grogu in bamboo by ElfenEar",
+                    "image": "http://localhost:8000/media/images/luke%20skywalker/deviantart_905953668_Luke_and_Grogu_in_bamboo.jpg",
+                    "image_thumbnail": "http://localhost:8000/media/CACHE/images/images/luke%20skywalker/deviantart_905953668_Luke_and_Grogu_in_bamboo/8784f4d9406a488d6619eb7aa256e1d6.jpg",
+                    "upload_time": "04-02-2022",
+                    "views": 414,
+                    "likes": 0
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Category": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "description": "category identification number",
+            "type": "number"
+          },
+          "title": {
+            "description": "name for the category",
+            "type": "string"
+          },
+          "description": {
+            "description": "description for the category",
+            "type": "string"
+          },
+          "image": {
+            "description": "URL to image representing the category",
+            "type": "string"
+          },
+          "rank": {
+            "description": "position to display the category in the UI",
+            "type": "number"
+          }
+        }
+      },
+      "Image": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "description": "image identification number",
+            "type": "number"
+          },
+          "collection": {
+            "description": "category belonging to the given image",
+            "type": "string"
+          },
+          "decription": {
+            "description": "image description",
+            "type": "string"
+          },
+          "image": {
+            "description": "location of the image resource",
+            "type": "string"
+          },
+          "image_thumbnail": {
+            "description": "location of the image thumbnail resource",
+            "type": "string"
+          },
+          "upload_time": {
+            "description": "date in which the image was uploaded",
+            "type": "string"
+          },
+          "views": {
+            "description": "number of views for the image",
+            "type": "number"
+          },
+          "likes": {
+            "description": "number of likes for the image",
+            "type": "number"
+          }
+        }
+      }
+    }
+  }
+}
+```
+
 </details>
-
----
-
-:pencil2: *Write your text here*
 
 ---
 
