@@ -1,7 +1,3 @@
-# Important information for Deadline 2
-
----
-
 # Database design and implementation
 
 ## Table User
