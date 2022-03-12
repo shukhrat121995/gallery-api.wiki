@@ -15,7 +15,7 @@
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented? |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1| `/api/characters` | returns a list of characters| GET | YES ✔️|
+|Resource Name 1| `/api/characters` | returns a list of characters (filters for searching)| GET | YES ✔️|
 |Resource Name 2| `/api/search` |returns a list of wallpapers that you specified in the url parameter (more description below table*) | GET |YES ✔️|
 |Resource Name 3| `/api/likes/<wallpaper_id>/increase` |incrementing likes number of a specific wallpaper | PUT|YES ✔️|
 |Resource Name 4| `/api/likes/<wallpaper_id>/decrease` |decrementin likes number of a specific wallpaper | PUT|YES ✔️|
