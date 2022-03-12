@@ -39,26 +39,6 @@
 <strong>The code repository must contain: </strong>
 <ol>
 	<li>The source code for the RESTful API&nbsp; ✔️</li>
-	<li>The external libraries that you have used ✔️</li>
-`asgiref==3.2.10`
-`certifi==2021.5.30`
-`chardet==4.0.0`
-`Django==3.1`
-`django-appconf==1.0.4`
-`django-cors-headers==3.7.0`
-`django-imagekit==4.0.2`
-`django-taggit==1.4.0`
-`djangorestframework==3.12.4`
-`idna==2.10`
-`pilkit==2.0`
-`Pillow==8.2.0`
-`psycopg2-binary==2.8.6`
-`pytz==2021.1`
-`requests==2.25.1`
-`six==1.16.0`
-`sqlparse==0.4.1`
-`urllib3==1.26.5`
-
 	<li>We recommend to include a set of scripts to setup and run your server ✔️</li>
 	<li>A database file or the necessary files and scripts to automatically populate your database ✔️</li>
 	<li>A <a href="documents/README.md">README.md</a> file containing:
@@ -69,24 +49,17 @@
 			<li>How to setup (e.g. modifying any configuration files) and run your RESTful API ✔️</li>
 			<li>The URL to access your API (usually <em>nameofapplication/api/version/</em>)=&gt; the path to your application ✔️</li>
 		</ul>
+        <li>The external libraries that you have used ✔️</li>
 	</li>
 </ol>
-
-
 </bloquote>
 
 </details>
 
 ---
-:pencil2: *You do not need to write anything in this section, just complete the implementation.*
-
----
 
 ### RESTful API testing
 <details>
-<summary>
-:computer:&nbsp;&nbsp;&nbsp;&nbsp; <strong>TODO: SOFTWARE TO DELIVER IN THIS SECTION</strong>
-</summary>
 
 <bloquote>
 <strong>The code repository must contain: </strong>
