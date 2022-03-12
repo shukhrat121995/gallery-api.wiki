@@ -77,7 +77,7 @@ instruction to execute tests in README.md file
 
 [Test Framework](https://github.com/shukhrat121995/gallery-api/tree/main/tests-gallery-api)
 
-Our test framework is written on Java. To run test see [README file](https://github.com/shukhrat121995/gallery-api/tree/main/tests-gallery-api#readme)
+Our test framework is written on Java. To run test see [README file](https://github.com/shukhrat121995/gallery-api/tree/main/tests-gallery-api)
 ![run tests](https://github.com/shukhrat121995/gallery-api/blob/main/tests-gallery-api/readme.png) 
 
 ### The main errors that you detected thanks to the functional testing:
