@@ -61,36 +61,48 @@
 ### RESTful API testing
 <details>
 
-<bloquote>
-<strong>The code repository must contain: </strong>
 <ol>
-	<li>The code to test your RESTful API (Functional test)
-		<ul>
-			<li>The code of the test MUST be commented indicating what you are going to test in each test case.</li>
-			<li>The test must include values that force error messages</li>
-		</ul>
-	</li>
-	<li>The external libraries that you have used</li>
-	<li>We recommend to include a set of scripts to execute your tests.</li>
-	<li>A database file or the necessary files and scripts to automatically populate your database.</li>
-	<li>A <a href="documents/README.md">README.md</a> file containing:
+	<li>The code to test your RESTful API (Functional test) ✔️ </li>
+	<li>The external libraries that you have used ✔️</li> 
+        external libraries are listed in README.md file
+	<li>We recommend to include a set of scripts to execute your tests. ✔️</li> 
+instruction to execute tests in README.md file
+	<li>A <a href="documents/README.md">README.md</a> file containing: ✔️
 		<ul>
 			<li>Dependencies (external libraries)</li>
 			<li>Instructions on how to run the different tests for your application.</li>
 		</ul>
 	</li>
 </ol>
-Do not forget to include in the <a href="doc/README.md">README.md</a> the instructions on how to run your tests. Discuss briefly which were the main errors that you detected thanks to the functional testing.
 
-Remember that you MUST implement a functional testing suite. A detailed description of the input / output in the a REST client plugin.
+[Test Framework](https://github.com/shukhrat121995/gallery-api/tree/main/tests-gallery-api)
 
-In this section it is your responsibility that your API handles requests correctly. All of the supported methods for each resource should work. You also need to show that invalid requests are properly handled, and that the response codes are correct in each situation.
-</bloquote>
+Our test framework is written on Java. To run test see [README file](https://github.com/shukhrat121995/gallery-api/tree/main/tests-gallery-api#readme)
+![run tests](https://github.com/shukhrat121995/gallery-api/blob/main/tests-gallery-api/readme.png) 
+
+### The main errors that you detected thanks to the functional testing:
+1. Some methods were incorrectly defined instead of PUT, it was used GET (e.g. `/api/increment-views/<wallpaper_id>`)
+2. If update incorrect wallpaper_id, we got 500 instead of 404
+```ruby
+GET: "/api/increment-views/incorrect_id"
+
+HTTP/1.1 500 Internal Server Error
+
+<html lang="en">
+  <head>
+    <title>Server Error (500)</title>
+  </head>
+  <body>
+    <h1>Server Error (500)</h1>
+    <p/>
+  </body>
+</html>
+
+java.lang.AssertionError: 1 expectation failed.
+Expected status code <404> but was <500>. 
+```
 
 </details>
-
----
-:pencil2: *You do not need to write anything in this section, just complete the implementation.*
 
 ---
 
