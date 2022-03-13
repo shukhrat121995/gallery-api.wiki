@@ -277,36 +277,14 @@ Also, some schemas are presented below for api-s:
 ---
 
 ### Caching
-
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Fill this section if you implemented server side caching</strong>
-</summary>
-<bloquote>
-Explain your caching decisions here. Include an explanation for every GET method in your API, explaining what is cached (or why it is not cached), and how long is it cached (and why). If you are using manual cache clearing, also explain when it happens.
-</bloquote>
-</details>
-
----
-
-:pencil2: *Write your text here*
+:pencil2: We will use `@method_decorator(cache_page(60*60*2))` this decorator in order to cache some of our endpoints. As cache_page decorator only works with GET and HEAD responses we will use it only for those two methods.
 
 ---
 
 ### Authentication
 
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Fill this section if you implemented authentication</strong>
-</summary>
-<bloquote>
-Explain your authentication scheme here. Describe the authentication requirements for each resource in your API, and your reasoning for the decisions. In addition, provide a plan for how API keys will be distributed, even if the distribution is not currently implemented.
-</bloquote>
-</details>
+:pencil2: We are going to use token-based authentication in our API. First, we are going to create a separate endpoint and it will be a POST method. While making this request we will include username and password in the body of the request. If the username and password are correct, the server will return the token, otherwise, we will return the corresponding error message. Once a user gets this token, he/she can use it while creating, modifying, or deleting wallpaper.
 
----
-
-:pencil2: *Write your text here*
 
 ---
 
