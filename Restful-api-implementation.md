@@ -124,11 +124,6 @@ The purpose of this application is to present website visitors with the artwork.
 
 ## Extras
 
-### URL Converters
-I will do it..
-
----
-
 ### Schema Validation
 Some Schema validation has been done in the frame of functional testing (look [verifyCharactersSchemaTest()](https://github.com/shukhrat121995/gallery-api/blob/main/tests-gallery-api/src/test/java/com/starwars/api/tests/GetCharactersTests.java) )
 
