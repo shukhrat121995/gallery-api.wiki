@@ -119,7 +119,7 @@ This principle states that actions are based on HTTP methods, and their implemen
 In our implementation:
 **GET** fetches a document from the API. This document will be the resource description of whatever is pointed at by the URI e.g `/api/search?format=api&limit=20&offset=0&query=&order=li`
 
-**PUT** replaces a resource with a new one, i.e. it quite literally puts a resource into the addressed URI. It is used mostly for modify operations, even though it technically also enables the creation of new resources
+**PUT** replaces a resource with a new one, i.e. it quite literally puts a resource into the addressed URI. It is used mostly for modify operations, even though it technically also enables the creation of new resources. e.g. `/api/likes/<wallpaper_id>/increase`
 
 **POST** is not as standardized in the HTTP specification itself, but in the context of REST, it creates a new child resource that belongs to the addressed resource. e.g. `/api/wallpaper`
 
