@@ -114,7 +114,19 @@ The main purpose of the Star Wars art gallery is to provide end-users with a ser
 * `/api/search/` is a GET method that allows users to search through the collection, providing arguments through query parameters.
 
 ### Uniform Interface
-The set of resources provides information to the client (web browser) in JSON format. This allows the client (developed using ReactJS) to retrieve this information in JSON format and present it in an elegant and meaningful way to the end-user.
+This principle states that actions are based on HTTP methods, and their implementation must follow the HTTP standard. The HTTP methods that are commonly used in REST APIs are: GET, PUT, POST, and DELETE. In addition, PATCH is also used but unlike the other four, it lacks a clear standard, and thus its implementation will always be API specific.
+
+In our implementation:
+**GET** fetches a document from the API. This document will be the resource description of whatever is pointed at by the URI e.g `/api/search?format=api&limit=20&offset=0&query=&order=li`
+
+**PUT** replaces a resource with a new one, i.e. it quite literally puts a resource into the addressed URI. It is used mostly for modify operations, even though it technically also enables the creation of new resources
+
+**POST** is not as standardized in the HTTP specification itself, but in the context of REST, it creates a new child resource that belongs to the addressed resource. e.g. `/api/wallpaper`
+
+**DELETE** literally deletes the addressed resource.
+e.g. `/api/wallpaper/<wallpaper_id>`
+
+**PATCH** applies some kind of modification to the addressed resource. 
 
 ### Statelessness
 The purpose of this application is to present website visitors with the artwork. At its core, the application simply delivers media content in the form of images. As a result, none of the implemented rest APIs require mechanisms to keep track of the state of its clients.
