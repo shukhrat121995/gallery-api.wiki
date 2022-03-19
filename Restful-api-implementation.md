@@ -108,10 +108,11 @@ Expected status code <404> but was <500>.
 
 ## REST conformance
 ### Addressability
-The main purpose of the Star Wars art gallery is to provide end-users with a service that allows them to view the artwork. Additionally, we want users to be able to find artwork based on their favorite characters. Given the vast collection of artwork, the API should also facilitate functions for searching and filtering the collection. These information are exposed through resources as follows:
+This principle states that everything of interest needs to be addressable with a uniform resource identifier, URI. When a client needs something from your API, it will send a request to the URI that belongs to the thing it needs, and it will always get the same resource as the response. One key thing to remember in REST: addresses are only assigned to resources, and they are essentially nouns. 
 
-* `/api/characters/` provides a list of characters that can be later used to filter the artwork.
-* `/api/search/` is a GET method that allows users to search through the collection, providing arguments through query parameters.
+The main purpose of the Star Wars art gallery is to provide end-users with a service that allows them to view the artwork. Additionally, we want users to be able to find artwork based on their favorite characters. Given the vast collection of artwork, the API should also facilitate functions for searching and filtering the collection. In other words, the URI is always the target of an action.
+Our URIs are designed as a tree structure that follows the data's inherent hierarchy. For instance, search method, settings (limit, offset, query, order) is underneath the search that produced them:
+`/api/search?format=api&limit=20&offset=0&query=&order=li`
 
 ### Uniform Interface
 This principle states that actions are based on HTTP methods, and their implementation must follow the HTTP standard. The HTTP methods that are commonly used in REST APIs are: GET, PUT, POST, and DELETE. In addition, PATCH is also used but unlike the other four, it lacks a clear standard, and thus its implementation will always be API specific.
