@@ -294,7 +294,7 @@ Also, some schemas are presented below for api-s:
 
 ### Authentication
 
-:pencil2: We are going to use token-based authentication in our API. First, we are going to create a separate endpoint and it will be a POST method. While making this request we will include username and password in the body of the request. If the username and password are correct, the server will return the token, otherwise, we will return the corresponding error message. Once a user gets this token, he/she can use it while creating, modifying, or deleting wallpaper.
+:pencil2: We have implemented a token-based authentication system. New users will be able to register in the system by providing ```email```, ```password``` and ```name``` fields. Then using his/her email and password will be able to request a token by calling ```/api/user/token/``` endpoint. Token will be generated and returned. Only registered users will be able to edit and create new wallpapers by including ```token``` in the header of the request.
 
 
 ---
