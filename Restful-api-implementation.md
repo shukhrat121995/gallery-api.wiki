@@ -15,15 +15,18 @@
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented? |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1| `/api/characters` | returns a list of characters (filters for searching)| GET | YES ✔️|
-|Resource Name 2| `/api/search` |returns a list of wallpapers that you specified in the url parameter (more description below table*) | GET |YES ✔️|
-|Resource Name 3| `/api/likes/<wallpaper_id>/increase` |incrementing likes number of a specific wallpaper | PUT|YES ✔️|
-|Resource Name 4| `/api/likes/<wallpaper_id>/decrease` |decrementin likes number of a specific wallpaper | PUT|YES ✔️|
-|Resource Name 5| `/api/increment-views/<wallpaper_id>` |incrementing the views number of a specific wallpaper| PUT|YES ✔️|
-|Resource Name 6| `/api/contact-us>` |post feedback from users, the body must contain full_name, email, and messager| POST|YES ✔️|
-|Resource Name 7| `/api/wallpaper` |creates a wallpaper| POST|NOT YET :x:|
-|Resource Name 8| `/api/wallpaper/<wallpaper_id>` |deletes a specific wallpaper| DELETE |NOT YET :x:|
-|Resource Name 9| `/api/auth`  |  creates a token for a user, body must contain username and password| POST|NOT YET :x:|
+|Resource Name 1| `/api/category` | returns a list of characters (filters for searching)| GET | YES ✔️|
+|Resource Name 2| `/api/search` |returns a list of wallpapers that you specified in the URL parameter (more description below table*) | GET |YES ✔️|
+|Resource Name 3| `/api/wallpaper/<wallpaper_id>` |returns an existing wallpaper JSON object | GET|YES ✔️|
+|Resource Name 3| `/api/wallpaper/` |creates a new wallpaper | POST|YES ✔️|
+|Resource Name 3| `/api/wallpaper/<wallpaper_id>` |updates an existing wallpaper | PUT|YES ✔️|
+|Resource Name 3| `/api/wallpaper/` |deletes an existing wallpaper | DELETE|YES ✔️|
+|Resource Name 3| `/api/wallpaper/<wallpaper_id>/` |incrementing or decrement likes number or increments the views number of a specific wallpaper | PATCH|YES ✔️|
+|Resource Name 6| `/api/contact-us` |post feedback from users, the body must contain full_name, email, and messager| POST|YES ✔️|
+|Resource Name 7| `/api/user/create/` |registers a new user in the system| POST|YES ✔️|
+|Resource Name 8| `/api/user/token/` |returns a token for an existing user| POST |YES ✔️|
+|Resource Name 8| `/api/user/me/` |returns an existing ujer JSON object| GET |YES ✔️|
+|Resource Name 8| `/api/user/me/` |updates an existing user credentials| PATCH |YES ✔️|
 
 *Resource Name2: `/api/search?format=api&limit=20&offset=0&query=&order=li`
 - limit - number of objects in returned JSON, 
