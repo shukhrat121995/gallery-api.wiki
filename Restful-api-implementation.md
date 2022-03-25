@@ -285,7 +285,7 @@ Also, some schemas are presented below for api-s:
 ---
 
 ### Caching
-:pencil2: We will use `@method_decorator(cache_page(60*60*2))` this decorator in order to cache some of our endpoints. As cache_page decorator only works with GET and HEAD responses we will use it only for those two methods.
+:pencil2: We will use `@method_decorator(cache_page(60*60*2))` this decorator in order to cache some of our endpoints. As cache_page decorator only works with GET and HEAD responses we will use it only for those two methods. As you can see we are caching our get request for 2 hours. Why specifically this amount of time? Well, it all depends. Yan set it for 5 minutes or 5days but you need to be aware of different things before doing that. First of all, the frequency of updates. Imagine you set a caching time for 5 days but you are refreshing the content of your endpoints quite often, for example, twice a day. It turns out that your users will be able to see these changes only after 5 days. Or there might be another situation. You don't have a huge user base and only 2-3 requests are made daily and there is no need to set a caching time for 5 minutes. That's why before using a cache decorates you have to be aware of it's pros and coins.
 
 ---
 
