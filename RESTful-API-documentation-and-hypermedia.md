@@ -98,26 +98,6 @@ For all resources you must cover:
 
 
 :pencil2: <strong>Put the link to your API documentation here</strong>
-
-
----
-
-## Hypermedia Implementation
-
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Fill this section if your API uses hypermedia</strong>
-</summary>
-
-<bloquote>
-Declare your chosen mediatype, and provide your reasoning for choosing that mediatype. For each custom link relation defined in your API's namespace, explain why it was needed (i.e. why there wasn't a suitable relation in the IANA standard). Explain how Connectedness is achieved in your API.
-</bloquote>
-</details>
-
----
-
-:pencil2: <strong>Write your description here</strong>
-
 ```ruby
 paths:
   /api/category:
@@ -193,6 +173,27 @@ paths:
           description: Not found by particular ID
 
 ```
+
+
+---
+
+## Hypermedia Implementation
+
+<details>
+<summary>
+:bookmark_tabs:&nbsp;&nbsp;<strong>Fill this section if your API uses hypermedia</strong>
+</summary>
+
+<bloquote>
+Declare your chosen mediatype, and provide your reasoning for choosing that mediatype. For each custom link relation defined in your API's namespace, explain why it was needed (i.e. why there wasn't a suitable relation in the IANA standard). Explain how Connectedness is achieved in your API.
+</bloquote>
+</details>
+
+---
+
+:pencil2: <strong>Write your description here</strong>
+
+
 
 ---
 
