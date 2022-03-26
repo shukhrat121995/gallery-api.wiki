@@ -118,6 +118,81 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 :pencil2: <strong>Write your description here</strong>
 
+```ruby
+paths:
+  /api/category:
+    get:
+      description: Get details of the categories
+      responses:
+        '200':
+          description: The list of all categories with details is returned
+          content:
+            application/json:
+              examples:
+                  "id": 33,
+                  "title": "darth vader",
+                  "description": "Not only is Darth Vader the most iconic character in Star Wars, but in all of cinema history. The voice, the suit, the breathing, you instantly know it's Vader whether you are a Star Wars fan or not. A character as iconic as the movies themselves. <br>\r\nThe tragic story of his fall to the dark side is an absolute tragedy, but at the same time, we can relate to him for his turn. The reveal that he was Luke’s father is also one of the most iconic and heartbreaking scenes in cinema.",
+                  "image": "https://starwarsarts.com/media/characters/darth_vader.jpg",
+                  "rank": 1
+   
+                  "id": 34,
+                  "title": "obi-wan kenobi",
+                  "description": "By any measure, Obi-Wan Kenobi was the greatest Jedi of his age. No other Jedi accomplished as much, sacrificed more, and above all, stayed true to his Order, Democracy, and the Republic. He even killed his own \"brother\" when it became the right thing to do. In the end, he even gave his own life to make sure Luke could get away, thus saving the galaxy again, with his last breath. No other Jedi delivered as many results as Obi-Wan.",
+                  "image": "https://starwarsarts.com/media/characters/kenobi.jpg",
+                  "rank": 2
+
+        '404':
+          description: The categories were not found
+
+paths:
+   /api/search?limit=<>&offset=<>&query=<>:
+    get:
+      description: returns a list of wallpapers that you specified 
+      responses:
+        '200':
+          description: The list of images is returned
+          content:
+            application/json:
+              examples:
+                  "images": [
+        {
+            "id": 880,
+            "collection": "revan",
+            "description": "Sith SWTOR by lakonstudio",
+            "image": "https://starwarsarts.com/media/images/revan/sith_star_wars___swtor_by_lakonstudio_del4a5k.png",
+            "image_thumbnail": "https://starwarsarts.com/media/CACHE/images/images/revan/sith_star_wars___swtor_by_lakonstudio_del4a5k/e5784364119cc3625f16ba424a13dd17.jpg",
+            "upload_time": "12-03-2022",
+            "views": 855,
+            "likes": 111
+        },
+        {
+            "id": 873,
+            "collection": "revan",
+            "description": "Darth Revan by witchking08 & Carolyn Staehle",
+            "image": "https://starwarsarts.com/media/images/revan/GFX2f3n6_4x.jpeg",
+            "image_thumbnail": "https://starwarsarts.com/media/CACHE/images/images/revan/GFX2f3n6_4x/b3d158f5819f5dc01f1643e1f5d4ab5e.jpeg",
+            "upload_time": "11-03-2022",
+            "views": 372,
+            "likes": 26
+        },
+        '404':
+          description: Nothing is found by searching request
+
+paths:
+   /api/wallpaper/<wallpaper_id>:
+    get:
+      description: returns an existing wallpaper 
+      responses:
+        '200':
+          description: returns an existing wallpaper
+          content:
+            application/json:
+              examples: ???
+                  
+        '404':
+          description: Not found by particular ID
+
+```
 
 ---
 
