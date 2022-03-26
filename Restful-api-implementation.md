@@ -28,7 +28,7 @@
 |Resource Name 8| `/api/user/me/` |returns an existing ujer JSON object| GET |YES ✔️|
 |Resource Name 8| `/api/user/me/` |updates an existing user credentials| PATCH |YES ✔️|
 
-*Resource Name2: `/api/search?format=api&limit=20&offset=0&query=&order=li`
+*Resource Name2: `/api/search?format=api&limit=20&offset=0&query=&order=likes`
 - limit - number of objects in returned JSON, 
 - offset - staring index, 
 - query - can you be used in order to search for some specific wallpaper (e.g. "star wars", "yoda" and etc.), but if it is None it will select all available wallpapers inside your database, 
