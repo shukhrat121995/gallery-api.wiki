@@ -172,6 +172,128 @@ paths:
         '404':
           description: Not found by particular ID
 
+paths:
+   /api/wallpaper/:
+    post:
+      description: creates a new wallpaper 
+      responses:
+        '200':
+          description: ???
+          content:
+            application/json:
+              examples: ???
+                  
+        '404':
+          description: 
+paths:
+   /api/wallpaper/<wallpaper_id>/:
+    put:
+      description: updates an existing wallpaper 
+      responses:
+        '200':
+          description: ???
+          content:
+            application/json:
+              examples: ???
+                  
+        '404':
+          description: 
+paths:
+   /api/wallpaper/<wallpaper_id>/:
+    delete:
+      description: deletes an existing wallpaper	 
+      responses:
+        '200':
+          description: ???
+          content:
+            application/json:
+              examples: ???
+                  
+        '404':
+          description: wallpaper is not found 
+
+paths:
+   /api/wallpaper/<wallpaper_id>/:
+    patch:
+      description: incrementing or decrement likes number or increments the views number of a specific wallpaper	 
+      responses:
+        '200':
+          description: ???
+          content:
+            application/json:
+              examples: ???
+                  
+        '404':
+          description: wallpaper is not found 
+
+paths:
+   /api/contact-us:
+    post:
+      description: post feedback from users, the body must contain full_name, email, and messager	 
+      responses:
+        '200':
+          description: create feedback from users and returns details of the user
+          content:
+            application/json:
+              examples: [
+    {
+        "id": 3,
+        "full_name": "Test",
+        "email": "mariiaaa.shushakova@gmail.com",
+        "message": "test"
+    },
+    {
+        "id": 4,
+        "full_name": "Test",
+        "email": "email_test@gmail.com",
+        "message": "test"
+    },
+                  
+        '404':
+          description: wallpaper is not found 
+paths:
+   /api/user/token/:
+    post:
+      description: returns a token for an existing user	 
+      responses:
+        '200':
+          description: ???
+          content:
+            application/json:
+              examples: ???
+                  
+        '401':
+          description: unauthorized
+
+paths:
+   /api/user/me/:
+    get:
+      description: returns an existing user JSON object	 
+      responses:
+        '200':
+          description: returns an existing user JSON object
+          content:
+            application/json:
+              examples: ???
+                  
+        '404':
+          description: not found
+
+paths:
+   /api/user/me/:
+    patch:
+      description: updates an existing user credentials		 
+      responses:
+        '200':
+          description: updates an existing user credentials	
+          content:
+            application/json:
+              examples: ???
+                  
+        '404':
+          description: not found
+
+
 ```
 
 
