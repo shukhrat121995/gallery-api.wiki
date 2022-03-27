@@ -128,8 +128,12 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 ---
 
-:pencil2: <strong>Write your description here</strong>
+:pencil2: <strong>It is not ready!!!</strong>
+The chosen mediatype is ???. It's used because it defines 
 
+The custom link relations are defined so everything is explicit and there are unique relations. Even though edit and delete existing in the IANA standard, we defined our own custom links, so everything is clear by just looking at the name of the link relations.
+
+The connectedness is achieved as all the resources are linked together. This means that from every resource, the client can move to other resources as they wish.
 
 
 ---
@@ -137,7 +141,9 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Hypermedia implementation|Shuhkrat Mirrakhimov|30h| 
+|Fixing mistakes from the previous meeting|Shuhkrat Mirrakhimov|10h|
+|Fixing mistakes from the previous meeting |Savidu Dias|15h| 
+|Making of documentation|Savidu Dias|5h| 
+|Making of documentation|Mariia Shushakova|10h| 
+|Fixing unit-tests |Mariia Shushakova|10h|
