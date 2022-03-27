@@ -99,7 +99,7 @@ For all resources you must cover:
 ---
 
 
-:pencil2: <strong>The link to the API documentation here</strong>
+:pencil2: <strong>The link to the API documentation</strong>
 
 https://documenter.getpostman.com/view/3012446/UVyn2JV6
 
@@ -122,6 +122,7 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 ---
 
 :pencil2: <strong>It is not ready!!!</strong>
+
 The chosen mediatype is ???. It's used because it defines 
 
 The custom link relations are defined so everything is explicit and there are unique relations. Even though edit and delete existing in the IANA standard, we defined our own custom links, so everything is clear by just looking at the name of the link relations.
