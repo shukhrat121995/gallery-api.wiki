@@ -128,14 +128,26 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 ---
 
-:pencil2: <strong>It is not ready!!!</strong>
+We decided to use Django default media type format JSON in our application. However, it can be changed, using the ```DEFAULT_RENDERER_CLASSES``` setting. As our primary goal is to provide an API for future mobile applications and website frontend, which will be created by using some popular JS libraries such as React or Vue, we thought that ```application/json``` representation will be suitable for us. 
 
-The chosen mediatype is ???. It's used because it defines 
-
-The custom link relations are defined so everything is explicit and there are unique relations. Even though edit and delete existing in the IANA standard, we defined our own custom links, so everything is clear by just looking at the name of the link relations.
-
-The connectedness is achieved as all the resources are linked together. This means that from every resource, the client can move to other resources as they wish.
-
+In our current API implementation, we included nested serializer representation for our Wallpaper. You can see the example down below
+```
+{
+  "id": 11,
+  "collection": {
+    "id": 1,
+    "title": "german shepherd",
+    "url": "http://127.0.0.1:8000/api/category/1/"
+  },
+  "description": "The White Shepherd also known as the \"White Swiss Shepherd\" is the predecessor of the German Shepherd, with origins dating back the Thuringian shepherds.",
+  "image": "http://127.0.0.1:8000/media/images/german%20shepherd/White-German-Shepherd-Feature.jpg",
+  "image_thumbnail": "http://127.0.0.1:8000/media/CACHE/images/images/german%20shepherd/White-German-Shepherd-Feature/788ce636a1a73b83899ade0637f8ff2d.jpg",
+  "upload_time": "2022-03-26T17:01:44.115369Z",
+  "views": 0,
+  "likes": 0
+},
+```
+However, we don't think that we have to split the collection in that way. I mean in our project we don't need to have such browseable links included inside the Wallpaper objects but we thought that it's good to have one for demo purposes and in order to achieve some connectedness so that clients will be able to move to the ``` category``` resource if they wish. 
 
 ---
 
