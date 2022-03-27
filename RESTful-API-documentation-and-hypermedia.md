@@ -42,11 +42,6 @@ You can get a maximum of 15 points after completing this section. More detailed 
 # RESTful API documentation
 
 ## Resource relations
-<details>
-
-
-</details>
-
 ---
 
 :pencil2: *Diagram*
@@ -104,7 +99,7 @@ For all resources you must cover:
 ---
 
 
-:pencil2: <strong>Put the link to your API documentation here</strong>
+:pencil2: <strong>The link to the API documentation here</strong>
 
 https://documenter.getpostman.com/view/3012446/UVyn2JV6
 
