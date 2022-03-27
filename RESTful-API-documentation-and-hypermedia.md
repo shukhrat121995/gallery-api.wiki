@@ -47,6 +47,7 @@ You can get a maximum of 15 points after completing this section. More detailed 
 :pencil2: *Diagram*
 
 ![diagram](https://github.com/shukhrat121995/gallery-api/blob/main/api_diagram.drawio.png)
+
 The following is the list and explanations of the `api/category`, `api/category/<id_category>` resources:
 * retrieve-all-category: all categories are retrieved
 * retrieve-specific-category: category of interest is retrieved 
