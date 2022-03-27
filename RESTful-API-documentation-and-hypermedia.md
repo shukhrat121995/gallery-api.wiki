@@ -1,8 +1,4 @@
 # Important information for Deadline 4
-
-
-:bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 4** *(see course information at [Lovelace](http://lovelace.oulu.fi))*
-
 ---
 <details>
 <summary>
@@ -47,23 +43,36 @@ You can get a maximum of 15 points after completing this section. More detailed 
 
 ## Resource relations
 <details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
 
-<bloquote>
-Include a state diagram of your application, in which each resource is a state. Describe also the state transitions. To build this diagram you should reuse the diagram created in DL1. You can use online tools such as <a href="https://www.draw.io/">draw.io or <a href="https://www.lucidchart.com/">lucidchart</a> to create the diagrams. You have an example in the following image
-
-<img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/Forum_state_diagram.png"></img>
-
-</bloquote>
 
 </details>
 
 ---
 
-:pencil2: *Draw here your state machine diagram*
+:pencil2: *Diagram*
+![diagram](https://github.com/shukhrat121995/gallery-api/tree/MariiaShushakova-patch-1)
 
+The following is the list and explanations of the `/api/category` resource:
+* retrieve-all: user can retrieve all categories.
+
+The following is the list and explanations of the `/api/wallpaper/<wallpaper_id>/` resource:
+* authorized-wallpaper-create: authorized user can create the wallpaper.
+* authorized-wallpaper-update: authorized user can update the wallpaper of interest.
+* authorized-wallpaper-delete: authorized user can delete the wallpaper of interest.
+* wallpaper-retrieve: any user can get the wallpaper of interest.
+
+The following is the list and explanations of the `/api/search` resource:
+* create-search: user can create a search (e.g. `/api/search?format=api&limit=20&offset=0&query=&order=likes`)
+
+The following is the list and explanations of the `/api/contact-us` resource:
+* create-contact: new feedback is created
+
+The following is the list and explanations of the `/api/user/create/` resource:
+* create-user: a new user is created in DB
+
+The following is the list and explanations of the `/api/user/token/` resource:
+* create-token: a new token is created  associated with a new user in DB
+* update-token: token can be updated
 ---
 
 ## API design
