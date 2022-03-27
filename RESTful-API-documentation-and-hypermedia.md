@@ -46,7 +46,7 @@ You can get a maximum of 15 points after completing this section. More detailed 
 
 :pencil2: *Diagram*
 
-![diagram](https://github.com/shukhrat121995/gallery-api/blob/main/Untitled%20Diagram.drawio.png)
+![diagram](https://github.com/shukhrat121995/gallery-api/blob/main/api_diagram.drawio.png)
 
 The following is the list and explanations of the `/api/wallpaper/<wallpaper_id>/` resource:
 * authorized-wallpaper-create: authorized user can create the wallpaper.
