@@ -15,18 +15,22 @@
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented? |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1| `/api/category` | returns a list of characters (filters for searching)| GET | YES ✔️|
-|Resource Name 2| `/api/search` |returns a list of wallpapers that you specified in the URL parameter (more description below table*) | GET |YES ✔️|
-|Resource Name 3| `/api/wallpaper/<wallpaper_id>` |returns an existing wallpaper JSON object | GET|YES ✔️|
-|Resource Name 3| `/api/wallpaper/` |creates a new wallpaper | POST|YES ✔️|
-|Resource Name 3| `/api/wallpaper/<wallpaper_id>` |updates an existing wallpaper | PUT|YES ✔️|
-|Resource Name 3| `/api/wallpaper/` |deletes an existing wallpaper | DELETE|YES ✔️|
-|Resource Name 3| `/api/wallpaper/<wallpaper_id>/` |incrementing or decrement likes number or increments the views number of a specific wallpaper | PATCH|YES ✔️|
-|Resource Name 6| `/api/contact-us` |post feedback from users, the body must contain full_name, email, and messager| POST|YES ✔️|
-|Resource Name 7| `/api/user/create/` |registers a new user in the system| POST|YES ✔️|
-|Resource Name 8| `/api/user/token/` |returns a token for an existing user| POST |YES ✔️|
-|Resource Name 8| `/api/user/me/` |returns an existing ujer JSON object| GET |YES ✔️|
-|Resource Name 8| `/api/user/me/` |updates an existing user credentials| PATCH |YES ✔️|
+|Resource 1: "category"| `/api/category` | returns a list of categories (filters for content)| GET | YES ✔️|
+|Resource 2: "category"| `/api/category/<category_id>` | returns a particular category | GET | YES ✔️|
+|Resource 3: "category"| `/api/category` | create the category | POST | YES ✔️|
+|Resource 4: "category"| `/api/category/<category_id>` | update the category | PUT | YES ✔️|
+|Resource 5: "category"| `/api/category/<category_id>` | delete the category | DELETE | YES ✔️|
+|Resource 6: "search"| `/api/search` | returns a list of wallpapers that you specified in the URL parameter (more description below table*) | GET |YES ✔️|
+|Resource 7: "wallpaper"| `/api/wallpaper/<wallpaper_id>` | returns an existing wallpaper JSON object | GET |YES ✔️|
+|Resource 8: "wallpaper"| `/api/wallpaper/` | creates a new wallpaper | POST |YES ✔️|
+|Resource 9: "wallpaper"| `/api/wallpaper/<wallpaper_id>` |updates an existing wallpaper | PUT |YES ✔️|
+|Resource 10: "wallpaper"| `/api/wallpaper/<wallpaper_id>` |deletes an existing wallpaper | DELETE |YES ✔️|
+|Resource 11: "wallpaper"| `/api/wallpaper/<wallpaper_id>/` |incrementing or decrement likes number or increments the views number of a specific wallpaper | PATCH|YES ✔️|
+|Resource 12: "contact-us"| `/api/contact-us` |create a feedback from users, the body must contain full_name, email, and messager| POST|YES ✔️|
+|Resource 13: "user"| `/api/user/create/` |registers a new user in the system| POST|YES ✔️|
+|Resource 14: "token"| `/api/user/token/` |returns a token for an existing user| POST |YES ✔️|
+|Resource 15: "user"| `/api/user/me/` |returns an existing ujer JSON object| GET |YES ✔️|
+|Resource 16: "user"| `/api/user/me/` |updates an existing user credentials| PATCH |YES ✔️|
 
 *Resource Name2: `/api/search?format=api&limit=20&offset=0&query=&order=likes`
 - limit - number of objects in returned JSON, 
