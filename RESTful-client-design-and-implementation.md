@@ -61,8 +61,15 @@ Provide a use case diagram of your application. For each case, specify which is 
 ---
 
 
-:pencil2: *Write here your text*
-
+:pencil2: The resources that cover the functionalities are as follows:
+* `/api/category` is responsible for retrieving all information or creating new information.
+* `/api/category/<category_id>`  for retrieving/deleting/updating specific information based on the category's id.
+* `/api/wallpaper` is responsible for retrieving all information or creating new information.
+* `/api/category/<wallpaper_id>`  for retrieving/deleting/updating specific information based on the wallpaper's id.
+* `/api/contact-us` is responsible for creating new information (feedback).
+* `/api/search` is responsible for retrieving specific information based on the provided criteria.
+* `/api/user/create` is responsible for registering a new user in the system.
+* `/api/user/me/` is responsible for retrieving all information or updating an existing user credentials.
 ---
 
 
