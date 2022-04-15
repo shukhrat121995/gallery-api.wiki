@@ -24,19 +24,6 @@ In this section your group must design, implement and test a client application 
 
 ---
 
-<details>
-<summary>
-:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Chapter evaluation (max 35 points)</strong>
-</summary>
-
-<bloquote>
-You can get a maximum of 25 points after completing this section for your client. In addition you can score 10 additional points for implementing an auxiliary service.
-</bloquote>
-
-</details>
-
----
-
 # RESTful Client
 
 
