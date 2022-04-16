@@ -59,9 +59,10 @@ Provide a use case diagram of your application. For each case, specify which is 
 </details>
 
 ---
+:pencil2: Use Case diagram of the client implementation:
+![useCase](https://github.com/shukhrat121995/gallery-api/blob/main/UseCaseDiagramm.png)
 
-
-:pencil2: The resources that cover the functionalities are as follows:
+The resources that cover the functionalities are as follows:
 * `/api/category` is responsible for retrieving all information or creating new information.
 * `/api/category/<category_id>`  for retrieving/deleting/updating specific information based on the category's id.
 * `/api/wallpaper` is responsible for retrieving all information or creating new information.
