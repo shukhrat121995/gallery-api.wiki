@@ -146,6 +146,7 @@ https://github.com/shukhrat121995/gallery-frontend
 
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
 
+![diagram](https://github.com/shukhrat121995/gallery-api/blob/main/Sequence%20Diagrams.drawio.png)
 ---
 
 
