@@ -10,7 +10,7 @@
 </summary>
 
 <bloquote>
-In this section your group must design, implement and test a client application that uses the RESTful API implemented by you. If you utilize HTML and JavaScript, it is mandatory that the HTML is contained in static files. It means that your server cannot generate HTML dynamically (using PHP or JSP).  All modifications made to the webpage must be done in the client side using javascript. Of course,  you can use anchors (<a>) to load a new URL. Please, consider  the <a href="http://en.wikipedia.org/wiki/Same_origin_policy">Same Origin Policy"</a>  because it might cause problems to your client implementation. It is recommend to host the files in a local HTTP server and not directly in your file system. We will give you more instructions in Exercise 4. 
+In this section your group must design, implement and test a client application that uses the RESTful API implemented by you. If you utilize HTML and JavaScript, it is mandatory that the HTML is contained in static files. It means that your server cannot generate HTML dynamically (using PHP or JSP).  All modifications made to the webpage must be done in the client-side using javascript. Of course,  you can use anchors (<a>) to load a new URL. Please, consider  the <a href="http://en.wikipedia.org/wiki/Same_origin_policy">Same Origin Policy"</a>  because it might cause problems to your client implementation. It is recommended to host the files in a local HTTP server and not directly in your file system. We will give you more instructions in Exercise 4. 
 
 </strong>
 <h3>CHAPTER GOALS</h3>
@@ -60,7 +60,7 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 ---
 :pencil2: Use Case diagram of the client implementation:
-![useCase](https://github.com/shukhrat121995/gallery-api/blob/main/Use Case Diagram.drawio.png)
+![useCase](https://github.com/shukhrat121995/gallery-api/blob/main/Use%20Case%20Diagram.drawio.png)
 
 The resources that cover the functionalities are as follows:
 * `/api/category` is responsible for retrieving all information or creating new information.
@@ -169,7 +169,8 @@ You must provide a description of the service. You must clarify which are the go
 ---
 
 :pencil2: *Write your description here*
-![diagram](https://github.com/shukhrat121995/gallery-api/blob/main/Sequence Diagrams.drawio.png)
+
+![diagram](https://github.com/shukhrat121995/gallery-api/blob/main/Sequence%20Diagrams.drawio.png)
 
 ---
 
