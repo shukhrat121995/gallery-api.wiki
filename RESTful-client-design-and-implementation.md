@@ -146,7 +146,9 @@ https://github.com/shukhrat121995/gallery-frontend
 
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
 
-![diagram](https://github.com/shukhrat121995/gallery-api/main/Capture.png)
+![diagram](https://github.com/shukhrat121995/gallery-api/blob/main/Capture.PNG)
+![diagram](https://github.com/shukhrat121995/gallery-api/blob/main/Capture2.PNG)
+![diagram](https://github.com/shukhrat121995/gallery-api/blob/main/Capture3.PNG)
 ---
 
 
