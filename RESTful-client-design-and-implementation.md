@@ -60,7 +60,7 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 ---
 :pencil2: Use Case diagram of the client implementation:
-![useCase](https://github.com/shukhrat121995/gallery-api/blob/main/UseCaseDiagramm.png)
+![useCase](https://github.com/shukhrat121995/gallery-api/blob/main/Use Case Diagram.drawio.png)
 
 The resources that cover the functionalities are as follows:
 * `/api/category` is responsible for retrieving all information or creating new information.
@@ -169,6 +169,7 @@ You must provide a description of the service. You must clarify which are the go
 ---
 
 :pencil2: *Write your description here*
+![diagram](https://github.com/shukhrat121995/gallery-api/blob/main/Sequence Diagrams.drawio.png)
 
 ---
 
