@@ -173,28 +173,15 @@ You must provide a description of the service. You must clarify which are the go
 
 :pencil2: *Write your description here*
 
-![diagram](https://github.com/shukhrat121995/gallery-api/blob/main/Sequence%20Diagrams.drawio.png)
+
 
 ---
 
 ### Functional requirements
 
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
+:pencil2: Sequence diagram that shows how the service communicates with other parts of the ecosystem:
 
-<bloquote>
-Provide a diagram that shows how the service communicates with other parts in the ecosystem.
-
-</bloquote>
-
-</details>
-
----
-
-:pencil2: *Put your diagram here*
-
+![diagram](https://github.com/shukhrat121995/gallery-api/blob/main/Sequence%20Diagrams.drawio.png)
 ---
 
 
