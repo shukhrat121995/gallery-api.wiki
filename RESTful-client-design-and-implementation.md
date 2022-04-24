@@ -77,7 +77,7 @@ The resources that cover the functionalities are as follows:
 ## Client design
 ### GUI layout
 
-:pencil2: For GUI layout we used Figma
+:pencil2: For GUI layout we used Figma:
 
 [Figma GUI layout](https://www.figma.com/file/I7o07f8E0MEwMwOGR6PaGR/gallery-api?node-id=0%3A1)
 
@@ -85,21 +85,11 @@ The resources that cover the functionalities are as follows:
 
 ### Screen workflow
 
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
+:pencil2: The screen workflow of our client is provided in the following:
 
-<bloquote>
-Draw the screen workflow of your client (which are the possible screens that you can access from one specific screen?)
+![screen_workflow](https://github.com/shukhrat121995/gallery-api/blob/main/screen_workflow.drawio.png)
 
-</bloquote>
-
-</details>
-
----
-
-:pencil2: *Add your diagrams here*
+![screen_flow_gif](https://github.com/shukhrat121995/gallery-api/blob/main/screenFlow.gif)
 
 ## Client implementation
 
