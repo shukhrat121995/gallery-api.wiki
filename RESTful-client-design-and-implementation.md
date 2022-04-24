@@ -177,8 +177,9 @@ You must provide a description of the service. You must clarify which are the go
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Implementation of the Client-Side|Shuhkrat Mirrakhimov|35h|  
+|README.md File, documentation regarding implementation|Shuhkrat Mirrakhimov|2h| 
+|Implementation of the GUI for the Client-Side |Savidu Dias|25h| 
+|Providing Diagrams |Savidu Dias|8h|
+|Providing documentation for the GUI implementation |Mariia Shushakova|15h| 
+|UI tests|Mariia Shushakova|15h| 
