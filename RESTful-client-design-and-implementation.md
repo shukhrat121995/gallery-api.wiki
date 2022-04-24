@@ -103,7 +103,8 @@ The resources that cover the functionalities are as follows:
 <ol>
 	<li>The source code for the client application.&nbsp;</li>
 	<li>External libraries. You can also report them in the <a href="doc/README.md">README.md</a> if the libraries are very big or need to be installed.</li>
-	<li>The code for testing the application (if it exists).</li>
+	<li>The code for testing the application (if it exists).</li> 
+[UI Tests](https://github.com/MariiaShushakova/test-gallery-api)
 	<li>We recommend to include a set of scripts to run your application and tests.</li>
 	<li>A <a href="doc/README.md">README.md</a> file containing:
 		<ul>
