@@ -124,7 +124,7 @@ Secondly, if we had started this project after this course ends, we would defini
 
 Worked out the Hypermedia part more carefully. 
 
-We have learned how to set a timeline for ourselves to finish tasks before the actual deadline and allocate resources. Sometimes when tasks were implemented, but there was not enough time for documentation and diagrams.
+We have learned how to set a timeline for ourselves to finish tasks before the actual deadline and allocate resources. Sometimes when tasks were implemented, there was not enough time for documentation and diagrams.
 
 
 
@@ -143,7 +143,6 @@ Comment where you encountered the main difficulties while doing your project wor
 
 </details>
 
----
 
 ---
 <details>
@@ -163,7 +162,8 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: *Write here your text*
+:pencil2: The course was useful in general.
+Sometimes we were frustrated because of Lovelace. What we mean is, when the solution is found, it works as expected, but Lovelace doesn't accept it because of format, incomplete wording of the task, or just a typo. And it was quite time-consuming not to perform the exercise, but to guess the right format of the answer.
 
 
 
