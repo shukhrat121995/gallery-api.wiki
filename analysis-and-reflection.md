@@ -24,8 +24,6 @@ In this section we are going to evaluate also the project management
 </details>
 
 ---
-
----
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Chapter evaluation (max 4.5 points)</strong>
@@ -57,8 +55,6 @@ Explain how you would improve your RESTful API and your client application. Try 
 </details>
 
 ---
-
----
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 1.5 points)</strong>
@@ -76,7 +72,14 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+:pencil2:  The API implementation can be improved in many ways to provide further endpoints based on extra variables that can affect UI functionality. 
+Provide API for work with different content (not only images). 
+
+To provide more detailed scenarios for roles, what actions can perform by an authorized user and just 'guess'-user.
+
+Furthermore, using asynchronous requests and implementing some caching mechanisms can ensure better performance. 
+
+Moreover, mobile implementation can be taken into consideration given that the backend is based on the API, so the API could be hosted on the cloud and leveraged in any platform.
 
 
 
@@ -96,8 +99,6 @@ Discuss in this section the things that you would have done differently if you s
 </details>
 
 ---
-
----
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 1.0 points)</strong>
@@ -115,7 +116,15 @@ Discuss in this section the things that you would have done differently if you s
 
 
 
-:pencil2: *Write here your text*
+:pencil2: short reflective description:
+
+First and foremost how to use properly GET/POST/PUT/PATCH and their differences. 
+
+Secondly, if we had started this project after this course ends, we would definitely have paid less attention to client implementation and mainly focused on API - implementation. 
+
+Worked out the Hypermedia part more carefully. 
+
+We have learned how to set a timeline for ourselves to finish tasks before the actual deadline and allocate resources. Sometimes when tasks were implemented, but there was not enough time for documentation and diagrams.
 
 
 
