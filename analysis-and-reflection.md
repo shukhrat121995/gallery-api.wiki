@@ -162,8 +162,10 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: The course was useful in general.
-Sometimes we were frustrated because of Lovelace. What we mean is, when the solution is found, it works as expected, but Lovelace doesn't accept it because of format, incomplete wording of the task, or just a typo. And it was quite time-consuming not to perform the exercise, but to guess the right format of the answer.
+:pencil2: The most difficult part of the project was getting a clear understanding of the theories that were taught in the exercises and understanding how it can be mapped to the project. One such example of this was understanding how hypermedia implementation can be related to this project.
+
+From the beginning of the project, we had a clear idea of what needed to be done. As a result, it was easy for the team to agree on a design and architecture for how the project should be implemented. However, we faced some challenges in the process of aligning the project with the requirements of the course that were brought forward in future exercises.
+
 
 
 
@@ -201,7 +203,8 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: The course was useful in general.
+Sometimes we were frustrated because of Lovelace. What we mean is, when the solution is found, it works as expected, but Lovelace doesn't accept it because of format, incomplete wording of the task, or just a typo. And it was quite time-consuming not to perform the exercise, but to guess the right format of the answer.
 
 
 ## Resources allocation
