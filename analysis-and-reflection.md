@@ -204,7 +204,7 @@ Make sincere comments about the course. How this course could be improved? What 
 ---
 
 :pencil2: The course was useful in general.
-Sometimes we were frustrated because of Lovelace. What we mean is, when the solution is found, it works as expected, but Lovelace doesn't accept it because of format, incomplete wording of the task, or just a typo. And it was quite time-consuming not to perform the exercise, but to guess the right format of the answer.
+Sometimes we were frustrated because of Lovelace. What we mean is, when the solution is found and it works as expected, but Lovelace doesn't accept the answer because of format, or incomplete wording of the task, or just a typo. And it was quite time-consuming not to perform the exercise, but to guess the right format of the answer.
 
 
 ## Resources allocation
